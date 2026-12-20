@@ -22,3 +22,10 @@
 #   Номер: 0001
 
 # Решение
+code = input()
+
+year = code[4:8]
+number = code[9:13]
+
+print('Год:', year)
+print('Номер:', number)

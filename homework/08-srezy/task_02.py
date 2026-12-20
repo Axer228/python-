@@ -30,3 +30,9 @@
 #   [1, 1]
 
 # Решение
+numbers = []
+
+for i in range(6):
+    numbers.append(int(input()))
+
+print(numbers[-2:])

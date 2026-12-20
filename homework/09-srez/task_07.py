@@ -30,3 +30,13 @@
 #   
 
 # Решение
+n = int(input())
+
+start = slice(0, 5)
+end = slice(6, 11)
+room = slice(12, None)
+
+for i in range(n):
+    lesson = input()
+
+    print(lesson[room] + ': начало ' + lesson[start] + ', конец ' + lesson[end])

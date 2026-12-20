@@ -32,3 +32,9 @@
 #   [10, 20, 30]
 
 # Решение
+start = int(input())
+end = int(input())
+step = int(input())
+
+marks = list(range(start, end, step))
+print(marks)

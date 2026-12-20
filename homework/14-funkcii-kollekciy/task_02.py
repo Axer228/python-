@@ -32,3 +32,13 @@
 #   
 
 # Решение
+n = int(input())
+
+journal = []
+
+for i in range(n):
+    record = input()
+    journal.append(record)
+
+for record in reversed(journal):
+    print(record)

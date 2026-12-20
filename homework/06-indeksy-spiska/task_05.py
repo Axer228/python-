@@ -30,3 +30,15 @@
 #   Сумма: 3
 
 # Решение
+numbers = []
+
+for i in range(6):
+    numbers.append(int(input()))
+
+total = 0
+
+for i in range(6):
+    if i % 2 == 0:
+        total += numbers[i]
+
+print('Сумма:', total)

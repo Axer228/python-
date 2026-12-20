@@ -39,3 +39,23 @@
 #   Всего: 1
 
 # Решение
+n = int(input())
+
+first = []
+
+for i in range(n):
+    number = int(input())
+    first.append(number)
+
+m = int(input())
+
+second = []
+
+for i in range(m):
+    number = int(input())
+    second.append(number)
+
+first.extend(second)
+
+print(first)
+print('Всего:', len(first))

@@ -35,3 +35,16 @@
 #   Холоднее всего: -10 (день 3)
 
 # Решение
+n = int(input())
+
+minimum = int(input())
+day = 1
+
+for i in range(2, n + 1):
+    temp = int(input())
+
+    if temp < minimum:
+        minimum = temp
+        day = i
+
+print('Холоднее всего:', minimum, '(день', day, ')')

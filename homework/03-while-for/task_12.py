@@ -28,3 +28,14 @@
 #     Слов: 0
 
 # Решение
+text = input('Фраза: ')
+count = 0
+
+for letter in text:
+    if letter == ' ':
+        count += 1
+
+if text != '':
+    count += 1
+
+print('Слов:', count)

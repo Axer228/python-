@@ -34,3 +34,20 @@
 #   Заказы совпадают
 
 # Решение
+n = int(input())
+
+first = []
+second = []
+
+for i in range(n):
+    product = input()
+    first.append(product)
+
+for i in range(n):
+    product = input()
+    second.append(product)
+
+if first == second:
+    print('Заказы совпадают')
+else:
+    print('Заказы разные')

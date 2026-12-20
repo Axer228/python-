@@ -32,3 +32,10 @@
 #   3: 5
 
 # Решение
+numbers = []
+
+for i in range(4):
+    numbers.append(int(input()))
+
+for i in range(4):
+    print(i, ':', numbers[i])

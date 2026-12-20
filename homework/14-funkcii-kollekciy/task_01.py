@@ -32,3 +32,13 @@
 #   
 
 # Решение
+n = int(input())
+
+buyers = []
+
+for i in range(n):
+    name = input()
+    buyers.append(name)
+
+for number, name in enumerate(buyers, start=1):
+    print(number, '.', name, sep=' ')

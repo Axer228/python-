@@ -32,3 +32,9 @@
 #   [9, 7, 5, 3]
 
 # Решение
+numbers = []
+
+for i in range(7):
+    numbers.append(int(input()))
+
+print(numbers[::2])

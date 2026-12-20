@@ -35,11 +35,11 @@
 #     Средний пароль
 
 # Решение: исправьте программу ниже
-password = input("Пароль: ")
-length = len(password)
-if length >= 8:
-    print("Средний пароль")
-if length >= 12:
-    print("Надёжный пароль")
+password = input('Пароль: ')
+
+if len(password) >= 12:
+    print('Надёжный пароль')
+elif len(password) >= 8:
+    print('Средний пароль')
 else:
-    print("Слабый пароль")
+    print('Слабый пароль')

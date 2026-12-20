@@ -43,3 +43,16 @@
 #     Кешбэк: 0.00 руб.
 
 # Решение
+category = input('Категория: ')
+price = float(input('Сумма покупки, руб.: '))
+
+if category == 'азс':
+    cashback = price * 0.05
+elif category == 'аптека':
+    cashback = price * 0.03
+elif category == 'супермаркет':
+    cashback = price * 0.01
+else:
+    cashback = 0
+
+print(f'Кешбэк: {cashback:.2f} руб.')

@@ -28,3 +28,16 @@
 #   Позиция: 1
 
 # Решение
+n = int(input())
+
+products = []
+
+for i in range(n):
+    product = input()
+    products.append(product)
+
+search = input()
+
+position = products.index(search) + 1
+
+print('Позиция:', position)

@@ -30,3 +30,15 @@
 #   Обычная очередь
 
 # Решение
+n = int(input())
+
+marks = []
+
+for i in range(n):
+    mark = input()
+    marks.append(mark)
+
+if marks and marks[0] == 'срочно':
+    print('Начать со срочного')
+else:
+    print('Обычная очередь')

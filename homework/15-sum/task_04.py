@@ -34,3 +34,12 @@
 #   Пятёрок: 0
 
 # Решение
+n = int(input())
+
+grades = []
+
+for i in range(n):
+    grade = int(input())
+    grades.append(grade == 5)
+
+print('Пятёрок:', sum(grades))

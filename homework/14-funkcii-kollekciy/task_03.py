@@ -30,3 +30,18 @@
 #   Сидоров: 2
 
 # Решение
+n = int(input())
+
+names = []
+grades = []
+
+for i in range(n):
+    name = input()
+    names.append(name)
+
+for i in range(n):
+    grade = int(input())
+    grades.append(grade)
+
+for i in range(n):
+    print(names[i] + ':', grades[i])

@@ -32,3 +32,15 @@
 #   Жары не было
 
 # Решение
+n = int(input())
+
+temperatures = []
+
+for i in range(n):
+    temperature = int(input())
+    temperatures.append(temperature > 30)
+
+if any(temperatures):
+    print('Жара была')
+else:
+    print('Жары не было')

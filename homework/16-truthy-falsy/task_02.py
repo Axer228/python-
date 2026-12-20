@@ -26,3 +26,9 @@
 #   В наличии: 1
 
 # Решение
+count = int(input())
+
+if count:
+    print('В наличии:', count)
+else:
+    print('Товар закончился')

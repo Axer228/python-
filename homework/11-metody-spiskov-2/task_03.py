@@ -33,3 +33,12 @@
 #   Троек: 0
 
 # Решение
+n = int(input())
+
+grades = []
+
+for i in range(n):
+    grade = int(input())
+    grades.append(grade)
+
+print('Троек:', grades.count(3))

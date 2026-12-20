@@ -43,3 +43,17 @@
 #   ['а', 'в']
 
 # Решение
+n = int(input())
+
+journal = []
+
+for i in range(n):
+    record = input()
+    journal.append(record)
+
+first = int(input())
+last = int(input())
+
+del journal[first - 1:last]
+
+print(journal)

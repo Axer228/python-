@@ -41,3 +41,15 @@
 #   Повторов подряд: 5
 
 # Решение
+numbers = []
+
+for i in range(6):
+    numbers.append(int(input()))
+
+count = 0
+
+for i in range(5):
+    if numbers[i] == numbers[i + 1]:
+        count += 1
+
+print('Повторов подряд:', count)

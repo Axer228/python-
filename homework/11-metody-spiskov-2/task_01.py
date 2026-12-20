@@ -26,3 +26,15 @@
 #   []
 
 # Решение
+n = int(input())
+
+answers = []
+
+for i in range(n):
+    answer = input()
+    answers.append(answer)
+
+removed = answers.pop()
+
+print('Убран:', removed)
+print(answers)
